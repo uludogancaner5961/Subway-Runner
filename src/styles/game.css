@@ -1,0 +1,16 @@
+#hud { position: absolute; inset: 0; z-index: 10; pointer-events: none; padding: calc(10px + var(--safe-t)) 12px 10px; }
+.hud-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.hud-score { display: flex; flex-direction: column; text-shadow: 0 2px 6px #000; line-height: 1.05; }
+.hud-score small { font-size: 12px; opacity: .85; font-weight: 700; } .hud-score b { font-size: 34px; font-weight: 900; }
+.hud-right { display: flex; align-items: center; gap: 8px; pointer-events: auto; }
+.icon-btn { width: 44px; height: 44px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .6); background: rgba(0, 0, 0, .5); color: #fff; font-size: 20px; cursor: pointer; }
+#hud-powerups { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; align-items: flex-start; }
+.pw-chip { display: flex; align-items: center; gap: 8px; background: rgba(0, 0, 0, .55); border-radius: 999px; padding: 4px 12px 4px 8px; width: 140px; }
+.pw-chip span { font-size: 20px; width: 26px; text-align: center; font-weight: 800; } .pw-chip i { flex: 1; height: 8px; background: rgba(255, 255, 255, .2); border-radius: 99px; overflow: hidden; } .pw-chip b { display: block; height: 100%; background: #4dd0e1; }
+#zone-banner { position: absolute; top: 24%; left: 50%; transform: translate(-50%, -10px); font-size: 28px; font-weight: 900; letter-spacing: 2px; text-shadow: 0 3px 10px #000; opacity: 0; transition: .4s; white-space: nowrap; }
+#zone-banner.show { opacity: 1; transform: translate(-50%, 0); }
+.overlay { position: absolute; inset: 0; z-index: 40; background: rgba(5, 8, 20, .72); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.overlay-box { width: min(100%, 400px); background: var(--panel); border: 2px solid #3a4780; border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 12px; text-align: center; box-shadow: 0 20px 60px rgba(0, 0, 0, .6); }
+.overlay-box h2 { margin: 0; letter-spacing: 2px; }
+.go-score small { display: block; opacity: .7; } .go-score b { font-size: 54px; color: var(--accent); line-height: 1; }
+.record { font-weight: 900; color: #ffd54f; animation: pulse 1s infinite alternate; border-radius: 10px; padding: 4px; }

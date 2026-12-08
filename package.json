@@ -1,0 +1,26 @@
+{
+  "name": "subway-runner-3d",
+  "version": "1.0.0",
+  "description": "Three.js ile 3D Endless Runner (Subway Surfers tarzı)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "start": "vite build && node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true
+  }
+}

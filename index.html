@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Subway Runner 3D</title>
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+</head>
+<body>
+<div id="app">
+  <canvas id="game-canvas"></canvas>
+
+  <div id="loading"><div class="spinner"></div><p id="loading-text">Yükleniyor…</p></div>
+
+  <div id="menu" class="screen hidden">
+    <div class="menu-top"><div class="gold-pill"><span class="coin-ico"></span><b class="gold-display">0</b></div></div>
+    <div class="menu-center">
+      <img class="logo" src="/images/logo.svg" alt="SUBWAY RUNNER" onerror="this.replaceWith(Object.assign(document.createElement('h1'),{className:'logo-text',textContent:'SUBWAY RUNNER'}))">
+      <div class="char-tag">Karakter: <b id="menu-char-name"></b></div>
+    </div>
+    <div class="menu-buttons">
+      <button class="btn btn-play" data-action="play">OYNA</button>
+      <div class="btn-grid">
+        <button class="btn" data-action="characters">KARAKTERLER</button>
+        <button class="btn" data-action="shop">MARKET</button>
+        <button class="btn" data-action="missions">GÖREVLER <span id="mission-badge" class="badge hidden">0</span></button>
+        <button class="btn" data-action="settings">AYARLAR</button>
+        <button class="btn btn-wide" data-action="highscore">EN YÜKSEK SKOR</button>
+      </div>
+      <div class="menu-foot">A/D · W/Space · S · ESC &nbsp;|&nbsp; Mobilde ekranı kaydır</div>
+    </div>
+  </div>
+
+  <div id="panel" class="panel hidden">
+    <div class="panel-box">
+      <div class="panel-head">
+        <h2 id="panel-title"></h2>
+        <div class="gold-pill small"><span class="coin-ico"></span><b class="gold-display">0</b></div>
+        <button class="btn-close" id="panel-close" aria-label="Kapat">✕</button>
+      </div>
+      <div id="panel-body" class="panel-body"></div>
+    </div>
+  </div>
+
+  <div id="hud" class="hidden">
+    <div class="hud-top">
+      <div class="hud-score"><small>SKOR</small><b id="hud-score">0</b><small id="hud-dist">0 m</small></div>
+      <div class="hud-right">
+        <div class="gold-pill"><span class="coin-ico"></span><b id="hud-coins">0</b></div>
+        <button id="btn-mute" class="icon-btn" aria-label="Ses">🔊</button>
+        <button id="btn-pause" class="icon-btn" aria-label="Duraklat">⏸</button>
+      </div>
+    </div>
+    <div id="hud-powerups"></div>
+    <div id="zone-banner"></div>
+  </div>
+
+  <div id="pause" class="overlay hidden">
+    <div class="overlay-box"><h2>DURAKLATILDI</h2>
+      <button class="btn btn-play" id="pause-resume">DEVAM ET</button>
+      <button class="btn" id="pause-restart">YENİDEN BAŞLA</button>
+      <button class="btn" id="pause-menu">ANA MENÜ</button>
+    </div>
+  </div>
+
+  <div id="gameover" class="overlay hidden">
+    <div class="overlay-box"><h2>OYUN BİTTİ</h2>
+      <div id="go-record" class="record hidden">🏆 YENİ REKOR!</div>
+      <div class="go-score"><small>SKOR</small><b id="go-score">0</b></div>
+      <div class="stat-grid"><div><small>En yüksek skor</small><b id="go-high">0</b></div><div><small>Altın</small><b id="go-coins">0</b></div><div><small>Mesafe</small><b id="go-dist">0 m</b></div></div>
+      <button class="btn btn-play" id="go-again">TEKRAR OYNA</button>
+      <button class="btn" id="go-menu">ANA MENÜYE DÖN</button>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

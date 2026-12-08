@@ -1,0 +1,1 @@
+Tüm 3D modeller (karakterler, trenler, binalar, rampalar vb.) kod ile üretilen Three.js geometrileridir (src/player.js, src/obstacles.js, src/world.js). Harici model dosyası kullanılmaz; bu nedenle lisans/yükleme sorunu yoktur.
